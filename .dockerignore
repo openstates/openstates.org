@@ -2,3 +2,5 @@ node_modules
 .venv
 *.pgdump
 openstates-postgres
+.git
+gha-creds-*.json
